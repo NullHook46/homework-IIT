@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #222222;
+}
+
+header {
+    background-color: #1f4e8c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 5px 0;
+}
+
+header p {
+    margin: 0;
+}
+
+nav {
+    background-color: #163a6b;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+nav a:hover {
+    background-color: #2d6bbf;
+}
+
+.container {
+    display: flex;
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto;
+    gap: 20px;
+}
+
+main {
+    flex: 3;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #dddddd;
+}
+
+aside {
+    flex: 1;
+    background-color: #e9eef5;
+    padding: 15px;
+    border: 1px solid #dddddd;
+}
+
+main h2, aside h3 {
+    margin-top: 0;
+    color: #1f4e8c;
+}
+
+a {
+    color: #1f4e8c;
+}
+
+footer {
+    background-color: #333333;
+    color: #dddddd;
+    text-align: center;
+    padding: 15px;
+}
+
+figure {
+    display: inline-block;
+    margin: 5px;
+    text-align: center;
+}
+
+figure img {
+    width: 300px;
+    border: 1px solid #999999;
+}
+
+figcaption {
+    font-size: 0.9em;
+    color: #555555;
+    max-width: 300px;
+}
+
+audio, video {
+    display: block;
+    margin: 10px 0;
+    max-width: 100%;
+}
+
+.video-pair {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+    gap: 16px;
+}
+.video-pair video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: black;
+}

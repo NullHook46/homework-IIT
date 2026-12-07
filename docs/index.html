@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная - Учебный сайт</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <h1>Учебный сайт студента МТУСИ</h1>
+        <p>Практическая работа № 3 по дисциплине «Введение в информационные технологии»</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="photos.html">Фотографии</a></li>
+            <li><a href="music.html">Музыка</a></li>
+            <li><a href="video.html">Видео</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <main>
+            <h2>Описание сайта</h2>
+            <p>Это учебный сайт, созданный в рамках практической работы № 3 «Начало работы с Web-ом».
+            Сайт состоит из главной страницы и трёх дочерних страниц. Каждая страница разделена на
+            шапку, панель навигации, содержимое, боковую панель и подвал.</p>
+            <p>Сайт написан на языке разметки HTML, оформлен с помощью таблицы стилей CSS,
+            а небольшой скрипт на JavaScript подставляет текущую дату. Фотографии, музыка, видео,
+            скрипты и стили хранятся в отдельных папках.</p>
+
+            <h2>Разделы сайта</h2>
+            <ul>
+                <li><a href="photos.html">Фотографии</a> - фотографии корпусов МТУСИ.</li>
+                <li><a href="music.html">Музыка</a> - страница с воспроизведением звукового файла.</li>
+                <li><a href="video.html">Видео</a> - страница с воспроизведением видеоролика.</li>
+            </ul>
+        </main>
+
+        <aside>
+            <h3>О сайте</h3>
+            <p>Учебный сайт, сделанный на 1 курсе МТУСИ в практической работе № 3.</p>
+            <h3>Полезные ссылки</h3>
+            <ul>
+                <li><a href="https://mtuci.ru/">Сайт МТУСИ</a></li>
+                <li><a href="https://developer.mozilla.org/ru/docs/Learn">Учебник MDN по веб-разработке</a></li>
+                <li><a href="https://code.visualstudio.com/">Visual Studio Code</a></li>
+            </ul>
+            <p id="today"></p>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Учебный сайт. МТУСИ, кафедра ТиЗВ.</p>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>

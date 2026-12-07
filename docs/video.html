@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Видео - Учебный сайт</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <h1>Учебный сайт студента МТУСИ</h1>
+        <p>Практическая работа № 3 по дисциплине «Введение в информационные технологии»</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="photos.html">Фотографии</a></li>
+            <li><a href="music.html">Музыка</a></li>
+            <li><a href="video.html">Видео</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <main>
+            <h2>Видео</h2>
+            <div class="video-pair">
+                <section><h3>Корпуса МТУСИ</h3>
+                    <video controls muted playsinline preload="auto" poster="images/photo1.jpg">
+                        <source src="video/mtuci.mp4" type="video/mp4">
+                    </video>
+                </section>
+                <section><h3>Клип из практической работы</h3>
+                    <video controls muted playsinline preload="auto" poster="video/poster.jpg">
+                        <source src="video/clip.mp4" type="video/mp4">
+                        <source src="video/clip.webm" type="video/webm">
+                    </video>
+                </section>
+            </div>
+            <p id="video-status" role="status"></p>
+            <button id="start-videos" hidden>Запустить оба видео</button>
+            <p><a href="index.html">Вернуться на главную страницу</a></p>
+        </main>
+
+        <aside>
+            <h3>Другие разделы</h3>
+            <ul>
+                <li><a href="photos.html">Фотографии</a></li>
+                <li><a href="music.html">Музыка</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Учебный сайт. МТУСИ, кафедра ТиЗВ.</p>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>

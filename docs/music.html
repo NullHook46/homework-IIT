@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Музыка - Учебный сайт</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <h1>Учебный сайт студента МТУСИ</h1>
+        <p>Практическая работа № 3 по дисциплине «Введение в информационные технологии»</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="photos.html">Фотографии</a></li>
+            <li><a href="music.html">Музыка</a></li>
+            <li><a href="video.html">Видео</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <main>
+            <h2>Музыка</h2>
+            <p>На этой странице размещён звуковой файл - пьеса Людвига ван Бетховена «К Элизе»
+            в фортепианном исполнении. Для воспроизведения используется элемент
+            <code>&lt;audio&gt;</code> с панелью управления.</p>
+            <audio controls>
+                <source src="music/fur_elise.mp3" type="audio/mpeg">
+                <source src="music/fur_elise.ogg" type="audio/ogg">
+                Ваш браузер не поддерживает воспроизведение звука.
+            </audio>
+            <p>Файл доступен в двух форматах: MP3 (основной) и OGG (запасной). Браузер сам выбирает
+            первый формат, который умеет воспроизводить.</p>
+            <p><a href="index.html">Вернуться на главную страницу</a></p>
+        </main>
+
+        <aside>
+            <h3>О файле</h3>
+            <ul>
+                <li>Произведение: Л. ван Бетховен, «К Элизе»</li>
+                <li>Формат: MP3, 128 кбит/с</li>
+                <li>Длительность: 2 мин 57 с</li>
+                <li>Частота дискретизации: 44,1 кГц</li>
+            </ul>
+            <p id="today"></p>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Учебный сайт. МТУСИ, кафедра ТиЗВ.</p>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>

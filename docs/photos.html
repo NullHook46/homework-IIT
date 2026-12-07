@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фотографии - Учебный сайт</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <h1>Учебный сайт студента МТУСИ</h1>
+        <p>Практическая работа № 3 по дисциплине «Введение в информационные технологии»</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="photos.html">Фотографии</a></li>
+            <li><a href="music.html">Музыка</a></li>
+            <li><a href="video.html">Видео</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <main>
+            <h2>Фотографии корпусов МТУСИ</h2>
+            <p>Несколько фотографий зданий университета. Щёлкните по ссылке под фотографией, чтобы открыть её в полном размере.</p>
+            <figure>
+                <a href="images/photo1.jpg"><img src="images/photo1.jpg" alt="Главный корпус МТУСИ на Авиамоторной улице, вход"></a>
+                <figcaption>Главный корпус МТУСИ на Авиамоторной улице, вход</figcaption>
+            </figure>
+            <figure>
+                <a href="images/photo2.jpg"><img src="images/photo2.jpg" alt="Главное здание МТУСИ, вид со двора"></a>
+                <figcaption>Главное здание МТУСИ, вид со двора</figcaption>
+            </figure>
+            <figure>
+                <a href="images/photo3.jpg"><img src="images/photo3.jpg" alt="Корпус на улице Лапина, 8"></a>
+                <figcaption>Корпус на улице Лапина, 8</figcaption>
+            </figure>
+            <figure>
+                <a href="images/photo4.jpg"><img src="images/photo4.jpg" alt="Главный корпус в Лефортове"></a>
+                <figcaption>Главный корпус в Лефортове</figcaption>
+            </figure>
+            <figure>
+                <a href="images/photo5.jpg"><img src="images/photo5.jpg" alt="Вход в университет, 2010 год"></a>
+                <figcaption>Вход в университет, 2010 год</figcaption>
+            </figure>
+            <p><a href="index.html">Вернуться на главную страницу</a></p>
+        </main>
+
+        <aside>
+            <h3>О фотографиях</h3>
+            <p>На снимках - учебные корпуса МТУСИ: главный корпус на Авиамоторной улице и корпус на улице Лапина.</p>
+            <p>Все фотографии лежат в папке images и открываются по щелчку в полном размере.</p>
+            <p id="today"></p>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; <span id="year">2026</span> Учебный сайт. МТУСИ, кафедра ТиЗВ.</p>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+</body>
+</html>
